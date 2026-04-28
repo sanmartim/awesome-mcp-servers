@@ -481,6 +481,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Platforms for orchestrating, transforming, and managing data pipelines. Enables AI agents to interact with complex ETL/ELT workflows, unify disparate data sources, and drive automated data operations across cloud and hybrid environments.
 
+- **[DataSpoc Lens](https://github.com/dataspoclab/dataspoc-lens)** - SQL, AI queries, Jupyter notebooks, and local cache over cloud Parquet (S3/GCS/Azure) via DuckDB. Agents discover tables, run SQL, ask in natural language, and manage cache freshness.
+- **[DataSpoc Pipe](https://github.com/dataspoclab/dataspoc-pipe)** - Data ingestion from 400+ Singer sources to Parquet in cloud buckets. Agents trigger pipelines, check status, read logs, and validate connections.
 - <img height="12" width="12" src="https://connection.keboola.com/favicon.ico" alt="Keboola Logo" /> **[Keboola](https://github.com/keboola/keboola-mcp-server)**<sup><sup>⭐</sup></sup> - Build robust data workflows, integrations, and analytics on a single intuitive platform.
 
 <br />
